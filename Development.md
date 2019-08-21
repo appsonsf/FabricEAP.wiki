@@ -26,4 +26,4 @@ FabricEAP和FabricSSO一样，需要依赖 SmsService 这个模拟服务才能�
 
 克隆或下载源代码到本地，以管理员权限启动VS，打开FabricEAP.sln，把EapSfApp设置为启动项目，按F5即可让VS把应用部署到本地集群，并启动调试。
 
-可以通过如下地址访问ApiGateway：<http://localhost:10121>
+可以通过如下地址查看ApiGateway的OpenApi Document：<http://localhost:10121/swagger>
