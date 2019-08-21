@@ -16,7 +16,7 @@
 
 ## 模拟服务
 
-FabricEAP和FabricSSO一样，需要依赖 SmsService 这个模拟服务才能完全的正常运行。在设计之处，EAP是需要依赖MDM来提供人员数据给企业通讯录服务，但是目前的 MdmDataDistributeApi 的模拟服务并未提供数据推送的功能，所以截止当前版本，通讯录的内容只能手动添加到数据库表中。
+FabricEAP和FabricSSO一样，需要依赖 SmsService 这个模拟服务才能完全的正常运行。在设计之初，EAP是需要依赖MDM来提供人员数据给企业通讯录服务，但是目前的 MdmDataDistributeApi 的模拟服务并未提供数据推送的功能，所以截止当前版本，通讯录的内容只能手动添加到数据库表中。
 
 接下来需要增强 MdmDataDistributeApi 的能力主动推送数据给EAP，或者提供一个通讯录数据的管理界面。
 
